@@ -35,6 +35,7 @@ Putting LLM capabilities into real business: 30+ enterprise agent deployments ·
 | **athena** (personal tool, private) | One-click install & configuration platform for agent skills: Tauri desktop + SKILL packaging toolchain + docs site, CI on 3 platforms |
 | **B2B overseas trade site** (client env) | Astro 7 + Node SSR, 4-locale i18n (incl. Arabic RTL), AI-triaged inquiry pipeline, full engineering baseline (RBAC / audit / Prometheus) |
 | **Ghost Huang Monorepo** (private) | Personal multi-repo full stack: Vue3 frontend + React admin + NestJS (25 business modules) + FastAPI microservice; migrated Java→NestJS via a multi-agent pipeline |
+| [**WeChat ordering mini-program**](https://github.com/dayzKo1/ptlw_vxxcx) | Native WeChat mini-program + cloud functions for ordering, merchant operations, order notifications and receipt printing |
 
 ## 🧰 Tech stack
 
@@ -62,6 +63,7 @@ Putting LLM capabilities into real business: 30+ enterprise agent deployments ·
 | **athena**（个人工具，私仓） | Agent 技能的一键安装与配置平台：Tauri 桌面端 + SKILL 打包工具链 + 文档站，三平台 CI |
 | **外贸 B2B 出海独立站**（客户环境） | Astro 7 + Node SSR，四语 i18n（含阿语 RTL），询盘 AI 分诊流水线，RBAC / 审计 / Prometheus 完整工程基线 |
 | **Ghost Huang Monorepo**（私仓） | 个人多仓全栈：Vue3 前端 + React 管理后台 + NestJS（25 业务模块）+ FastAPI 微服务，用多智能体流水线完成 Java→NestJS 迁移 |
+| [**微信点餐小程序**](https://github.com/dayzKo1/ptlw_vxxcx) | 原生微信小程序 + 云开发：点餐、商户端管理、订单通知与蓝牙小票打印 |
 
 ## 🧰 技术栈
 
